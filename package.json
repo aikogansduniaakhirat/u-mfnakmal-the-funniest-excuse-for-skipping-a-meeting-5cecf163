@@ -1,0 +1,11 @@
+{
+  "name": "u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: an excuse for skipping a pointless meeting, from the only person who remembers the decision was already mad",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
